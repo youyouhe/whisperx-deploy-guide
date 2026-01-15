@@ -121,3 +121,7 @@ whisperx test.wav \
 ---
 
 **Happy Transcribing! 🎉**
+
+---
+
+中文版 | [English](README_en.md)
